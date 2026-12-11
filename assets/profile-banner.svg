@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#080D17"/>
+      <stop offset="1" stop-color="#101827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#58A6FF"/>
+      <stop offset=".55" stop-color="#7EE787"/>
+      <stop offset="1" stop-color="#A371F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <circle cx="1060" cy="45" r="170" fill="#58A6FF" opacity=".055"/>
+  <circle cx="1120" cy="220" r="120" fill="#A371F7" opacity=".05"/>
+  <g fill="#58A6FF" opacity=".35">
+    <circle cx="48" cy="48" r="2"/><circle cx="48" cy="68" r="2"/>
+    <circle cx="68" cy="48" r="2"/><circle cx="68" cy="68" r="2"/>
+  </g>
+  <text x="58" y="92" fill="#8B949E" font-family="monospace" font-size="16">&gt; arpit.profile --initialize</text>
+  <text x="58" y="145" fill="#F0F6FC" font-family="monospace" font-weight="700" font-size="49">ARPIT MISHRA S</text>
+  <rect x="58" y="168" width="1084" height="3" rx="2" fill="url(#accent)"/>
+  <text x="58" y="206" fill="#C9D1D9" font-family="monospace" font-size="22">FULL-STACK ENGINEER  /  AI BUILDER  /  SYSTEMS THINKER</text>
+  <text x="58" y="238" fill="#7EE787" font-family="monospace" font-size="16">CHENNAI, INDIA  •  BUILDING SOFTWARE THAT WORKS IN THE REAL WORLD</text>
+</svg>
